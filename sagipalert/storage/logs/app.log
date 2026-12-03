@@ -1,0 +1,18 @@
+[2026-12-02T15:41:32+01:00] RuntimeException C:\xampp\htdocs\sagipalert1\sagipalert\src\core\Database.php:29
+[2026-12-02T15:41:33+01:00] RuntimeException C:\xampp\htdocs\sagipalert1\sagipalert\src\core\Database.php:29
+[2026-12-02T16:20:00+01:00] PDOException C:\xampp\htdocs\sagipalert1\sagipalert\src\controllers\ReportingController.php:272
+[2026-12-02T16:20:19+01:00] PDOException C:\xampp\htdocs\sagipalert1\sagipalert\src\controllers\ReportingController.php:272
+[2026-12-02T16:20:33+01:00] PDOException C:\xampp\htdocs\sagipalert1\sagipalert\src\controllers\ReportingController.php:272
+[2026-12-02T16:20:48+01:00] PDOException C:\xampp\htdocs\sagipalert1\sagipalert\src\controllers\ReportingController.php:272
+[2026-12-02T16:32:28+01:00] PDOException C:\xampp\htdocs\sagipalert1\sagipalert\src\controllers\ReportingController.php:272
+[2026-12-02T16:33:58+01:00] PDOException C:\xampp\htdocs\sagipalert1\sagipalert\src\controllers\ReportingController.php:271
+[2026-12-02T16:34:51+01:00] PDOException: SQLSTATE[22P02]: Invalid text representation: 7 ERROR:  invalid input syntax for type boolean: ""
+CONTEXT:  unnamed portal parameter $9 = '' C:\xampp\htdocs\sagipalert1\sagipalert\src\controllers\ReportingController.php:271
+[2026-12-02T16:37:37+01:00] PDOException: SQLSTATE[42804]: Datatype mismatch: 7 ERROR:  column "incident_id" is of type bigint but expression is of type text
+LINE 2:              SELECT DISTINCT reporter_user_id, $1, $2, $3 FR...
+                                                       ^
+HINT:  You will need to rewrite or cast the expression. C:\xampp\htdocs\sagipalert1\sagipalert\src\controllers\CoordinationController.php:455
+[2026-12-02T16:37:38+01:00] PDOException: SQLSTATE[42804]: Datatype mismatch: 7 ERROR:  column "incident_id" is of type bigint but expression is of type text
+LINE 2:              SELECT DISTINCT reporter_user_id, $1, $2, $3 FR...
+                                                       ^
+HINT:  You will need to rewrite or cast the expression. C:\xampp\htdocs\sagipalert1\sagipalert\src\controllers\CoordinationController.php:455

@@ -1,0 +1,196 @@
+                                                 DELIVERABLE NO. 2
+             REVIEW OF RELATED LITERATURE AND CONCEPTS OF THE SYSTEM
+
+         Emergency incident management is an important part of maintaining public safety
+because emergencies such as vehicular accidents, fires, medical emergencies, and natural
+disasters require timely reporting, accurate information, coordinated response, and proper
+documentation. Managing these incidents involves different individuals and organizations that
+must communicate effectively, assess incident information, assign appropriate responders,
+monitor response activities, and maintain reliable records.
+
+         Information technology provides opportunities to improve emergency incident
+management through centralized information systems, digital reporting, geolocation, notifications,
+and electronic records management. These technologies can help organize incident information,
+support coordination among authorized personnel, and provide a more systematic way of
+monitoring emergency response activities. Reviewing related literature and existing systems is
+therefore important in identifying established practices, useful technologies, and potential gaps
+that can guide the development of a proposed system.
+
+         This chapter reviews local and foreign literature relevant to SagipAlert: A Community
+Emergency Incident Reporting, Dispatch, Coordination, Response, and Documentation System
+for Minglanilla, Cebu. It focuses on the use of digital technologies for incident reporting,
+emergency coordination, response monitoring, and documentation. The reviewed literature will
+serve as a basis for identifying relevant system functions and explaining how SagipAlert can
+support the organized management of emergency and public safety incidents.
+
+     Begin with a broad introduction about the importance of this deliverable in your project.
+     Provide background information and context, explaining why RRL/RRS is important.
+     Give an overview of the purpose and objectives this section and what are you trying to
+
+         achieve or investigate?
+
+2.1 Local Literature
+
+Title of the Literature:
+Source / Author:
+
+Context Here...
+
+A Disaster Risk Reduction Monitoring and Incident Reporting System with Geolocation
+and SMS Technology. By: Jessie Richie Naval de los Santos and co-authors,
+         The study described Bandilyo App as a system that supports real-time updates, incident
+response monitoring, coordination planning, and humanitarian activities. Its use of geolocation
+technology helps provide location-related information, while SMS technology supports
+communication. The researchers also evaluated the system using the ISO/IEC 25010 software
+quality assessment instrument and reported an overall rating of 4.38, interpreted as "Extremely
+Efficient," in the source's reported evaluation.
+
+         The study demonstrates the relevance of integrating digital reporting, location information,
+communication technologies, and monitoring functions into a disaster management system.
+These capabilities are related to SagipAlert, which aims to provide a centralized platform for
+receiving emergency incident reports, recording incident locations, coordinating responders,
+monitoring response activities, and maintaining incident documentation.
+
+         Although Bandilyo App provides a relevant local reference, SagipAlert has a distinct focus.
+It is designed specifically for Minglanilla, Cebu, and covers incident verification, priority and
+severity classification, emergency dispatch, responder assignment, role-based access, audit
+trails, and centralized documentation. These requirements provide a basis for developing a
+system suited to the intended users and emergency management activities in the target
+municipality.
+
+LAN-Based Emergency Response Dispatching and City Assistance System for Biñan
+City Hall, By: Vasti A. Golpe, Charles Mervin L. Bathan, and Vince Marq D. Montilla (2022).
+
+         Golpe, Bathan, and Montilla (2022) developed a LAN-based Emergency Response
+Dispatching and City Assistance System for Biñan City Hall. The study aimed to improve
+communication between offices, record emergency information, manage available emergency
+vehicles, and display incident locations on a map. The researchers used a descriptive research
+method to gather feedback from call center agents and control room personnel. The findings
+indicated that the system helped reduce the time needed to record caller information and
+generate emergency reports. The researchers also recommended additional features, including
+mapping software and an Android application.
+
+         This study is relevant to SagipAlert because both systems aim to improve emergency
+incident reporting, dispatching, location identification, and response coordination through
+technology. However, SagipAlert also focuses on incident verification, priority and severity
+classification, response status monitoring, secure access, and centralized incident
+documentation for Minglanilla, Cebu.
+
+2.2 Foreign Literature
+
+Title of the Literature:
+Source / Author:
+Context Here...
+
+Challenges and Obstacles in Sharing and Coordinating Information During Multi-Agency
+Disaster Response: Propositions from Field Exercises By: Bharosa, Lee, and Janssen
+(2010)
+
+The study examines the challenges and obstacles encountered by different organizations when
+sharing and coordinating information during disaster response operations. The researchers
+investigated multi-agency disaster management exercises to understand how emergency
+personnel exchange information and coordinate their activities. The findings indicate that
+information sharing can be affected by differences in organizational responsibilities, limited
+understanding of other agencies' processes, and difficulties in using information systems
+effectively. The study emphasizes the importance of improving information accessibility,
+understanding the responsibilities of participating organizations, and providing appropriate
+information systems to support coordination during emergency situations.
+
+This literature is relevant to the development of SagipAlert, a Community Emergency Incident
+Reporting, Dispatch, Coordination, Response, and Documentation System for Minglanilla,
+Cebu. Similar to the challenges discussed in the study, emergency incident management
+requires accurate and timely information sharing among community residents, dispatch
+personnel, emergency responders, and system administrators. SagipAlert aims to address
+these needs by providing a centralized platform where incident reports can be submitted,
+reviewed, verified, and organized. It also supports responder assignment, incident status
+monitoring, and digital documentation to help authorized personnel coordinate their
+responsibilities. Furthermore, the system's role-based access and centralized incident records
+are intended to make relevant information available to authorized users according to their
+assigned roles. Therefore, the study provides a foundation for considering information sharing,
+coordination, and system usability in developing SagipAlert to support emergency incident
+management in Minglanilla, Cebu.
+
+Towards Coordinated Self-Organization: An Actor-Centered Framework for the Design of
+Disaster Management Information Systems (2020) By: Vittorio Nespeca, Tina Comes,
+Kenny Meesters, and Frances Brazier (2020)
+
+The study by Nespeca, Comes, Meesters, and Brazier (2020) discusses how disaster
+management information systems can help people and organizations communicate and
+coordinate during emergencies. It explains that these systems should consider the different
+roles, responsibilities, and information needs of the people involved in disaster response. The
+study also highlights the importance of sharing information, preparing for disasters, and
+organizing information to support emergency response.
+This literature is related to the Sagip Alert System because the system aims to help residents
+report emergencies and allow dispatch personnel, responders, and administrators to manage
+incident information. By providing organized information and clear user roles, Sagip Alert can
+help improve communication and coordination among the people involved in responding to
+emergencies. This can support faster and more organized emergency assistance.
+
+2.3 Synthesis
+         The reviewed local and foreign literature emphasizes the importance of information
+technology in improving emergency incident reporting, information sharing, and coordination.
+Ignaco (2021) focused on using a mobile application to report incidents and identify their
+locations through GPS coordinates or Google Maps, while Bharosa, Lee, and Janssen (2010)
+examined the challenges of sharing information and coordinating activities among different
+organizations during disaster response. Both studies emphasize the importance of accessible
+incident information and effective coordination among the people and organizations involved in
+emergency management.
+
+         Although the two studies focus on different aspects of emergency management, their
+findings complement each other. Incident reporting and location identification help provide
+essential information about emergencies, while effective information sharing and coordination
+help ensure that relevant personnel can access and use that information. These insights are
+relevant to SagipAlert because the proposed system aims to support emergency incident
+reporting, verification and assessment, dispatch, responder assignment, response monitoring,
+and documentation through one centralized platform.
+
+         Based on these insights, the researchers propose SagipAlert, a Community Emergency
+Incident Reporting, Dispatch, Coordination, Response, and Documentation System for
+Minglanilla, Cebu. The proposed system aims to bring together incident reporting, location
+recording, verification and assessment, priority and severity classification, dispatch, responder
+assignment, response monitoring, and incident documentation in one centralized platform. It will
+also include notifications, reports, audit trail, and role-based access control to support
+communication, organized records, accountability, and information security. The reviewed
+literature provides a foundation for identifying relevant features and considerations in developing
+SagipAlert to support emergency incident management in the local community.
+
+         The process of combining information from multiple sources to form a cohesive
+understanding or new perspective on a topic.
+
+         It involves not just summarizing individual sources but integrating and analyzing them to
+highlight relationships, patterns, and insights that may not be evident when considering each
+source in isolation.
+
+REFERENCES
+
+Compile the references here using the same format given in deliverable number one.
+De los Santos, J. R. N., Michelle, G., Copino, R. C., & Loyaga, L. (2020). Bandilyo App: A
+Disaster Risk Reduction Monitoring and Incident Reporting System with Geolocation and SMS
+Technology. In 2020 IEEE 12th International Conference on Humanoid, Nanotechnology,
+Information Technology, Communication and Control, Environment, and Management
+(HNICEM) (pp. 1­5). IEEE.
+
+https://scholar.google.com/scholar
+
+Golpe, V. A., Bathan, C. M. L., & Montilla, V. M. D. (2022). LAN-Based Emergency Response
+Dispatching and City Assistance System for Biñan City Hall. Ani: Letran Calamba Research
+Report, 18(1).
+https://scholar.google.com/scholar
+
+Bharosa, N., Lee, J., & Janssen, M. (2010). Challenges and obstacles in sharing and coordinating
+information during multi-agency disaster response: Propositions from field exercises. Information
+Systems Frontiers, 12, 49­65.
+
+https://doi.org/10.1007/s10796-009-9174-z
+
+Source: Information Systems Frontiers, 12, 49­65.
+https://doi.org/10.1007/s10796-009-9174-z
+
+Nespeca, V., Comes, T., Meesters, K., & Brazier, F. (2020). Towards coordinated self-organization: An
+actor-centered framework for the design of disaster management information systems. International
+Journal of Disaster Risk Reduction, 51, Article 101887.
+
+[https://doi.org/10.1016/j.ijdrr.2020.101887]
+
+(https://doi.org/10.1016/j.ijdrr.2020.101887)
+

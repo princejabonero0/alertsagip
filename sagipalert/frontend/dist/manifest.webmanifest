@@ -1,0 +1,17 @@
+{
+  "name": "SagipAlert",
+  "short_name": "SagipAlert",
+  "description": "Minglanilla community emergency coordination",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fff7f5",
+  "theme_color": "#b71c1c",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
